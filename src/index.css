@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  background: linear-gradient(to bottom, #fff0f5, #ffe4ec);
+  color: #4b2e39;
+}
+
+.script-font {
+  font-family: 'Dancing Script', cursive;
+}
+
+.glass {
+  background: rgba(255,255,255,0.3);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+.floating-heart {
+  position: fixed;
+  animation: float 10s linear infinite;
+  opacity: 0.5;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(100vh);
+  }
+  to {
+    transform: translateY(-120vh);
+  }
+}
